@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: akt-otbora-prob
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: WEB_APP_URL
+        value: https://script.google.com/macros/s/AKfycbwEbjzaK9arDROS8VvFFiJJ82C8r9Z7f7myq1moTkQTYrmewF7CO0L6DW6tdWbIeNm3/exec

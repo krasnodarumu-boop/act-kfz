@@ -1,0 +1,56 @@
+/* Существующие стили остаются */
+
+.main-nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.main-nav button {
+    margin: 0 10px;
+}
+
+.journal-actions {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.journal-list {
+    margin-top: 20px;
+}
+
+.journal-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.journal-item:hover {
+    background-color: #f9f9f9;
+}
+
+.journal-number {
+    font-weight: bold;
+    width: 100px;
+}
+
+.journal-date {
+    width: 100px;
+}
+
+.journal-product {
+    flex: 1;
+    margin: 0 15px;
+}
+
+.journal-location {
+    width: 200px;
+}
+
+.journal-item button {
+    padding: 5px 10px;
+    font-size: 14px;
+}
